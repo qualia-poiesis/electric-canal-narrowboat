@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "electric-canal-narrowboat",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/electric-canal-narrowboat",
+  "entry_source": "source/electric-canal-narrowboat.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

@@ -1,0 +1,203 @@
+// Solar-Electric Catchment Canal Skiff & Water-Quality Survey Boat (electric-canal-narrowboat) — Showcase-Grade Made-World Hypermedia (.hmc) & Holographic 10D v2 Script
+// Work-Packet: POIESIS-WP-MAR-01 | Organization: github.com/qualia-poiesis/electric-canal-narrowboat | Quality Profile: production16
+requires [capability("capability.invoke")];
+
+// --- Flared Chine Hull Lofted from Pointed Bow Stem (+Z) to Transom Stern (-Z) ---
+let m_hull_keel = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.481,0.26,-1.86],[0.481,0.26,-1.86],[0.53,0.26,-1.811],[0.53,0.26,-1.629],[0.481,0.26,-1.58],[-0.481,0.26,-1.58],[-0.53,0.26,-1.629],[-0.53,0.26,-1.811]],[[-0.5813,0.24,-1.275],[0.5813,0.24,-1.275],[0.66,0.24,-1.1963],[0.66,0.24,-0.9038],[0.5813,0.24,-0.825],[-0.5813,0.24,-0.825],[-0.66,0.24,-0.9038],[-0.66,0.24,-1.1963]],[[-0.6212,0.24,-0.225],[0.6212,0.24,-0.225],[0.7,0.24,-0.1462],[0.7,0.24,0.1462],[0.6212,0.24,0.225],[-0.6212,0.24,0.225],[-0.7,0.24,0.1462],[-0.7,0.24,-0.1462]],[[-0.52,0.25,0.84],[0.52,0.25,0.84],[0.59,0.25,0.91],[0.59,0.25,1.19],[0.52,0.25,1.26],[-0.52,0.25,1.26],[-0.59,0.25,1.19],[-0.59,0.25,0.91]],[[-0.085,0.3,1.68],[0.085,0.3,1.68],[0.12,0.3,1.715],[0.12,0.3,1.845],[0.085,0.3,1.88],[-0.085,0.3,1.88],[-0.12,0.3,1.845],[-0.12,0.3,1.715]]],interpolation:"cubic",caps:true});
+// --- Gunwale Timber Trim, Teal Rub-Rail Strakes, Cockpit Floor & 3 Thwart Benches ---
+let m_cockpit_floor_deck = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.5352,0.25,-1.37],[0.5352,0.25,-1.37],[0.5472,0.25,-1.358],[0.5472,0.25,1.258],[0.5352,0.25,1.27],[-0.5352,0.25,1.27],[-0.5472,0.25,1.258],[-0.5472,0.25,-1.358]],[[-0.558,0.2545,-1.425],[0.558,0.2545,-1.425],[0.57,0.2545,-1.413],[0.57,0.2545,1.313],[0.558,0.2545,1.325],[-0.558,0.2545,1.325],[-0.57,0.2545,1.313],[-0.57,0.2545,-1.413]],[[-0.558,0.3055,-1.425],[0.558,0.3055,-1.425],[0.57,0.3055,-1.413],[0.57,0.3055,1.313],[0.558,0.3055,1.325],[-0.558,0.3055,1.325],[-0.57,0.3055,1.313],[-0.57,0.3055,-1.413]],[[-0.5352,0.31,-1.37],[0.5352,0.31,-1.37],[0.5472,0.31,-1.358],[0.5472,0.31,1.258],[0.5352,0.31,1.27],[-0.5352,0.31,1.27],[-0.5472,0.31,1.258],[-0.5472,0.31,-1.358]]],interpolation:"linear",caps:true});
+let m_gunwale_timber_port = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.7008,0.46,-1.538],[-0.6192,0.46,-1.538],[-0.6072,0.46,-1.526],[-0.6072,0.46,1.426],[-0.6192,0.46,1.438],[-0.7008,0.46,1.438],[-0.7128,0.46,1.426],[-0.7128,0.46,-1.526]],[[-0.703,0.466,-1.6],[-0.617,0.466,-1.6],[-0.605,0.466,-1.588],[-0.605,0.466,1.488],[-0.617,0.466,1.5],[-0.703,0.466,1.5],[-0.715,0.466,1.488],[-0.715,0.466,-1.588]],[[-0.703,0.534,-1.6],[-0.617,0.534,-1.6],[-0.605,0.534,-1.588],[-0.605,0.534,1.488],[-0.617,0.534,1.5],[-0.703,0.534,1.5],[-0.715,0.534,1.488],[-0.715,0.534,-1.588]],[[-0.7008,0.54,-1.538],[-0.6192,0.54,-1.538],[-0.6072,0.54,-1.526],[-0.6072,0.54,1.426],[-0.6192,0.54,1.438],[-0.7008,0.54,1.438],[-0.7128,0.54,1.426],[-0.7128,0.54,-1.526]]],interpolation:"linear",caps:true});
+let m_rub_strake_teal_port = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.7152,0.34,-1.4228],[-0.684,0.34,-1.4228],[-0.6756,0.34,-1.4144],[-0.6756,0.34,1.3144],[-0.684,0.34,1.3228],[-0.7152,0.34,1.3228],[-0.7236,0.34,1.3144],[-0.7236,0.34,-1.4144]],[[-0.7158,0.346,-1.48],[-0.6834,0.346,-1.48],[-0.6746,0.346,-1.4712],[-0.6746,0.346,1.3713],[-0.6834,0.346,1.38],[-0.7158,0.346,1.38],[-0.7246,0.346,1.3713],[-0.7246,0.346,-1.4712]],[[-0.7158,0.414,-1.48],[-0.6834,0.414,-1.48],[-0.6746,0.414,-1.4712],[-0.6746,0.414,1.3713],[-0.6834,0.414,1.38],[-0.7158,0.414,1.38],[-0.7246,0.414,1.3713],[-0.7246,0.414,-1.4712]],[[-0.7152,0.42,-1.4228],[-0.684,0.42,-1.4228],[-0.6756,0.42,-1.4144],[-0.6756,0.42,1.3144],[-0.684,0.42,1.3228],[-0.7152,0.42,1.3228],[-0.7236,0.42,1.3144],[-0.7236,0.42,-1.4144]]],interpolation:"linear",caps:true});
+let m_gunwale_timber_starboard = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.6192,0.46,-1.538],[0.7008,0.46,-1.538],[0.7128,0.46,-1.526],[0.7128,0.46,1.426],[0.7008,0.46,1.438],[0.6192,0.46,1.438],[0.6072,0.46,1.426],[0.6072,0.46,-1.526]],[[0.617,0.466,-1.6],[0.703,0.466,-1.6],[0.715,0.466,-1.588],[0.715,0.466,1.488],[0.703,0.466,1.5],[0.617,0.466,1.5],[0.605,0.466,1.488],[0.605,0.466,-1.588]],[[0.617,0.534,-1.6],[0.703,0.534,-1.6],[0.715,0.534,-1.588],[0.715,0.534,1.488],[0.703,0.534,1.5],[0.617,0.534,1.5],[0.605,0.534,1.488],[0.605,0.534,-1.588]],[[0.6192,0.54,-1.538],[0.7008,0.54,-1.538],[0.7128,0.54,-1.526],[0.7128,0.54,1.426],[0.7008,0.54,1.438],[0.6192,0.54,1.438],[0.6072,0.54,1.426],[0.6072,0.54,-1.526]]],interpolation:"linear",caps:true});
+let m_rub_strake_teal_starboard = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.684,0.34,-1.4228],[0.7152,0.34,-1.4228],[0.7236,0.34,-1.4144],[0.7236,0.34,1.3144],[0.7152,0.34,1.3228],[0.684,0.34,1.3228],[0.6756,0.34,1.3144],[0.6756,0.34,-1.4144]],[[0.6834,0.346,-1.48],[0.7158,0.346,-1.48],[0.7246,0.346,-1.4712],[0.7246,0.346,1.3713],[0.7158,0.346,1.38],[0.6834,0.346,1.38],[0.6746,0.346,1.3713],[0.6746,0.346,-1.4712]],[[0.6834,0.414,-1.48],[0.7158,0.414,-1.48],[0.7246,0.414,-1.4712],[0.7246,0.414,1.3713],[0.7158,0.414,1.38],[0.6834,0.414,1.38],[0.6746,0.414,1.3713],[0.6746,0.414,-1.4712]],[[0.684,0.42,-1.4228],[0.7152,0.42,-1.4228],[0.7236,0.42,-1.4144],[0.7236,0.42,1.3144],[0.7152,0.42,1.3228],[0.684,0.42,1.3228],[0.6756,0.42,1.3144],[0.6756,0.42,-1.4144]]],interpolation:"linear",caps:true});
+let m_bow_foredeck = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.4392,0.46,1.1536],[0.4392,0.46,1.1536],[0.4512,0.46,1.1656],[0.4512,0.46,1.7944],[0.4392,0.46,1.8064],[-0.4392,0.46,1.8064],[-0.4512,0.46,1.7944],[-0.4512,0.46,1.1656]],[[-0.458,0.466,1.14],[0.458,0.466,1.14],[0.47,0.466,1.152],[0.47,0.466,1.808],[0.458,0.466,1.82],[-0.458,0.466,1.82],[-0.47,0.466,1.808],[-0.47,0.466,1.152]],[[-0.458,0.534,1.14],[0.458,0.534,1.14],[0.47,0.534,1.152],[0.47,0.534,1.808],[0.458,0.534,1.82],[-0.458,0.534,1.82],[-0.47,0.534,1.808],[-0.47,0.534,1.152]],[[-0.4392,0.54,1.1536],[0.4392,0.54,1.1536],[0.4512,0.54,1.1656],[0.4512,0.54,1.7944],[0.4392,0.54,1.8064],[-0.4392,0.54,1.8064],[-0.4512,0.54,1.7944],[-0.4512,0.54,1.1656]]],interpolation:"linear",caps:true});
+let m_bow_brass_mooring_post = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.036,0.54,1.62],[0.0324,0.54,1.6044],[0.0225,0.54,1.5918],[0.008,0.54,1.5849],[-0.008,0.54,1.5849],[-0.0225,0.54,1.5918],[-0.0324,0.54,1.6044],[-0.036,0.54,1.62],[-0.0324,0.54,1.6356],[-0.0225,0.54,1.6482],[-0.008,0.54,1.6551],[0.008,0.54,1.6551],[0.0225,0.54,1.6482],[0.0324,0.54,1.6356]],[[0.044,0.72,1.62],[0.0396,0.72,1.6009],[0.0274,0.72,1.5856],[0.0098,0.72,1.5771],[-0.0098,0.72,1.5771],[-0.0274,0.72,1.5856],[-0.0396,0.72,1.6009],[-0.044,0.72,1.62],[-0.0396,0.72,1.6391],[-0.0274,0.72,1.6544],[-0.0098,0.72,1.6629],[0.0098,0.72,1.6629],[0.0274,0.72,1.6544],[0.0396,0.72,1.6391]]],interpolation:"linear",caps:true});
+let m_stern_transom_deck = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.516,0.46,-1.7408],[0.516,0.46,-1.7408],[0.528,0.46,-1.7288],[0.528,0.46,-1.3112],[0.516,0.46,-1.2992],[-0.516,0.46,-1.2992],[-0.528,0.46,-1.3112],[-0.528,0.46,-1.7288]],[[-0.538,0.466,-1.75],[0.538,0.466,-1.75],[0.55,0.466,-1.738],[0.55,0.466,-1.302],[0.538,0.466,-1.29],[-0.538,0.466,-1.29],[-0.55,0.466,-1.302],[-0.55,0.466,-1.738]],[[-0.538,0.534,-1.75],[0.538,0.534,-1.75],[0.55,0.534,-1.738],[0.55,0.534,-1.302],[0.538,0.534,-1.29],[-0.538,0.534,-1.29],[-0.55,0.534,-1.302],[-0.55,0.534,-1.738]],[[-0.516,0.54,-1.7408],[0.516,0.54,-1.7408],[0.528,0.54,-1.7288],[0.528,0.54,-1.3112],[0.516,0.54,-1.2992],[-0.516,0.54,-1.2992],[-0.528,0.54,-1.3112],[-0.528,0.54,-1.7288]]],interpolation:"linear",caps:true});
+let m_thwart_bench_0 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.564,0.385,-0.8736],[0.564,0.385,-0.8736],[0.576,0.385,-0.8616],[0.576,0.385,-0.5784],[0.564,0.385,-0.5664],[-0.564,0.385,-0.5664],[-0.576,0.385,-0.5784],[-0.576,0.385,-0.8616]],[[-0.588,0.3902,-0.88],[0.588,0.3902,-0.88],[0.6,0.3902,-0.868],[0.6,0.3902,-0.572],[0.588,0.3902,-0.56],[-0.588,0.3902,-0.56],[-0.6,0.3902,-0.572],[-0.6,0.3902,-0.868]],[[-0.588,0.4497,-0.88],[0.588,0.4497,-0.88],[0.6,0.4497,-0.868],[0.6,0.4497,-0.572],[0.588,0.4497,-0.56],[-0.588,0.4497,-0.56],[-0.6,0.4497,-0.572],[-0.6,0.4497,-0.868]],[[-0.564,0.455,-0.8736],[0.564,0.455,-0.8736],[0.576,0.455,-0.8616],[0.576,0.455,-0.5784],[0.564,0.455,-0.5664],[-0.564,0.455,-0.5664],[-0.576,0.455,-0.5784],[-0.576,0.455,-0.8616]]],interpolation:"linear",caps:true});
+let m_thwart_bench_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.564,0.385,-0.1036],[0.564,0.385,-0.1036],[0.576,0.385,-0.0916],[0.576,0.385,0.1916],[0.564,0.385,0.2036],[-0.564,0.385,0.2036],[-0.576,0.385,0.1916],[-0.576,0.385,-0.0916]],[[-0.588,0.3902,-0.11],[0.588,0.3902,-0.11],[0.6,0.3902,-0.098],[0.6,0.3902,0.198],[0.588,0.3902,0.21],[-0.588,0.3902,0.21],[-0.6,0.3902,0.198],[-0.6,0.3902,-0.098]],[[-0.588,0.4497,-0.11],[0.588,0.4497,-0.11],[0.6,0.4497,-0.098],[0.6,0.4497,0.198],[0.588,0.4497,0.21],[-0.588,0.4497,0.21],[-0.6,0.4497,0.198],[-0.6,0.4497,-0.098]],[[-0.564,0.455,-0.1036],[0.564,0.455,-0.1036],[0.576,0.455,-0.0916],[0.576,0.455,0.1916],[0.564,0.455,0.2036],[-0.564,0.455,0.2036],[-0.576,0.455,0.1916],[-0.576,0.455,-0.0916]]],interpolation:"linear",caps:true});
+let m_thwart_bench_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.564,0.385,0.6664],[0.564,0.385,0.6664],[0.576,0.385,0.6784],[0.576,0.385,0.9616],[0.564,0.385,0.9736],[-0.564,0.385,0.9736],[-0.576,0.385,0.9616],[-0.576,0.385,0.6784]],[[-0.588,0.3902,0.66],[0.588,0.3902,0.66],[0.6,0.3902,0.672],[0.6,0.3902,0.968],[0.588,0.3902,0.98],[-0.588,0.3902,0.98],[-0.6,0.3902,0.968],[-0.6,0.3902,0.672]],[[-0.588,0.4497,0.66],[0.588,0.4497,0.66],[0.6,0.4497,0.672],[0.6,0.4497,0.968],[0.588,0.4497,0.98],[-0.588,0.4497,0.98],[-0.6,0.4497,0.968],[-0.6,0.4497,0.672]],[[-0.564,0.455,0.6664],[0.564,0.455,0.6664],[0.576,0.455,0.6784],[0.576,0.455,0.9616],[0.564,0.455,0.9736],[-0.564,0.455,0.9736],[-0.576,0.455,0.9616],[-0.576,0.455,0.6784]]],interpolation:"linear",caps:true});
+// --- 4 Canopy Stanchions, Cambered Timber Canopy & 2 Marine Solar PV Panels ---
+let m_canopy_stanchion_0 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.538,0.52,-0.82],[-0.5402,0.52,-0.8296],[-0.5463,0.52,-0.8372],[-0.5551,0.52,-0.8415],[-0.5649,0.52,-0.8415],[-0.5737,0.52,-0.8372],[-0.5798,0.52,-0.8296],[-0.582,0.52,-0.82],[-0.5798,0.52,-0.8105],[-0.5737,0.52,-0.8028],[-0.5649,0.52,-0.7985],[-0.5551,0.52,-0.7985],[-0.5463,0.52,-0.8028],[-0.5402,0.52,-0.8105]],[[-0.538,1.38,-0.82],[-0.5402,1.38,-0.8296],[-0.5463,1.38,-0.8372],[-0.5551,1.38,-0.8415],[-0.5649,1.38,-0.8415],[-0.5737,1.38,-0.8372],[-0.5798,1.38,-0.8296],[-0.582,1.38,-0.82],[-0.5798,1.38,-0.8105],[-0.5737,1.38,-0.8028],[-0.5649,1.38,-0.7985],[-0.5551,1.38,-0.7985],[-0.5463,1.38,-0.8028],[-0.5402,1.38,-0.8105]]],interpolation:"linear",caps:true});
+let m_canopy_stanchion_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.582,0.52,-0.82],[0.5798,0.52,-0.8296],[0.5737,0.52,-0.8372],[0.5649,0.52,-0.8415],[0.5551,0.52,-0.8415],[0.5463,0.52,-0.8372],[0.5402,0.52,-0.8296],[0.538,0.52,-0.82],[0.5402,0.52,-0.8105],[0.5463,0.52,-0.8028],[0.5551,0.52,-0.7985],[0.5649,0.52,-0.7985],[0.5737,0.52,-0.8028],[0.5798,0.52,-0.8105]],[[0.582,1.38,-0.82],[0.5798,1.38,-0.8296],[0.5737,1.38,-0.8372],[0.5649,1.38,-0.8415],[0.5551,1.38,-0.8415],[0.5463,1.38,-0.8372],[0.5402,1.38,-0.8296],[0.538,1.38,-0.82],[0.5402,1.38,-0.8105],[0.5463,1.38,-0.8028],[0.5551,1.38,-0.7985],[0.5649,1.38,-0.7985],[0.5737,1.38,-0.8028],[0.5798,1.38,-0.8105]]],interpolation:"linear",caps:true});
+let m_canopy_stanchion_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.538,0.52,0.72],[-0.5402,0.52,0.7105],[-0.5463,0.52,0.7028],[-0.5551,0.52,0.6986],[-0.5649,0.52,0.6986],[-0.5737,0.52,0.7028],[-0.5798,0.52,0.7105],[-0.582,0.52,0.72],[-0.5798,0.52,0.7296],[-0.5737,0.52,0.7372],[-0.5649,0.52,0.7415],[-0.5551,0.52,0.7415],[-0.5463,0.52,0.7372],[-0.5402,0.52,0.7296]],[[-0.538,1.38,0.72],[-0.5402,1.38,0.7105],[-0.5463,1.38,0.7028],[-0.5551,1.38,0.6986],[-0.5649,1.38,0.6986],[-0.5737,1.38,0.7028],[-0.5798,1.38,0.7105],[-0.582,1.38,0.72],[-0.5798,1.38,0.7296],[-0.5737,1.38,0.7372],[-0.5649,1.38,0.7415],[-0.5551,1.38,0.7415],[-0.5463,1.38,0.7372],[-0.5402,1.38,0.7296]]],interpolation:"linear",caps:true});
+let m_canopy_stanchion_3 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.582,0.52,0.72],[0.5798,0.52,0.7105],[0.5737,0.52,0.7028],[0.5649,0.52,0.6986],[0.5551,0.52,0.6986],[0.5463,0.52,0.7028],[0.5402,0.52,0.7105],[0.538,0.52,0.72],[0.5402,0.52,0.7296],[0.5463,0.52,0.7372],[0.5551,0.52,0.7415],[0.5649,0.52,0.7415],[0.5737,0.52,0.7372],[0.5798,0.52,0.7296]],[[0.582,1.38,0.72],[0.5798,1.38,0.7105],[0.5737,1.38,0.7028],[0.5649,1.38,0.6986],[0.5551,1.38,0.6986],[0.5463,1.38,0.7028],[0.5402,1.38,0.7105],[0.538,1.38,0.72],[0.5402,1.38,0.7296],[0.5463,1.38,0.7372],[0.5551,1.38,0.7415],[0.5649,1.38,0.7415],[0.5737,1.38,0.7372],[0.5798,1.38,0.7296]]],interpolation:"linear",caps:true});
+let m_boat_canopy = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.68,1.36,-1.01],[0.0,1.54,-1.01],[0.68,1.36,-1.01],[0.68,1.41,-1.01],[0.34,1.5,-1.01],[0.0,1.59,-1.01],[-0.34,1.5,-1.01],[-0.68,1.41,-1.01]],[[-0.68,1.36,-0.386],[0.0,1.54,-0.386],[0.68,1.36,-0.386],[0.68,1.41,-0.386],[0.34,1.5,-0.386],[0.0,1.59,-0.386],[-0.34,1.5,-0.386],[-0.68,1.41,-0.386]],[[-0.68,1.36,0.286],[0.0,1.54,0.286],[0.68,1.36,0.286],[0.68,1.41,0.286],[0.34,1.5,0.286],[0.0,1.59,0.286],[-0.34,1.5,0.286],[-0.68,1.41,0.286]],[[-0.68,1.36,0.91],[0.0,1.54,0.91],[0.68,1.36,0.91],[0.68,1.41,0.91],[0.34,1.5,0.91],[0.0,1.59,0.91],[-0.34,1.5,0.91],[-0.68,1.41,0.91]]],interpolation:"linear",caps:true});
+let m_marine_solar_array = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.4392,1.55,-0.8276],[0.4392,1.55,-0.8276],[0.4512,1.55,-0.8156],[0.4512,1.55,0.7156],[0.4392,1.55,0.7276],[-0.4392,1.55,0.7276],[-0.4512,1.55,0.7156],[-0.4512,1.55,-0.8156]],[[-0.458,1.553,-0.86],[0.458,1.553,-0.86],[0.47,1.553,-0.848],[0.47,1.553,0.748],[0.458,1.553,0.76],[-0.458,1.553,0.76],[-0.47,1.553,0.748],[-0.47,1.553,-0.848]],[[-0.458,1.587,-0.86],[0.458,1.587,-0.86],[0.47,1.587,-0.848],[0.47,1.587,0.748],[0.458,1.587,0.76],[-0.458,1.587,0.76],[-0.47,1.587,0.748],[-0.47,1.587,-0.848]],[[-0.4392,1.59,-0.8276],[0.4392,1.59,-0.8276],[0.4512,1.59,-0.8156],[0.4512,1.59,0.7156],[0.4392,1.59,0.7276],[-0.4392,1.59,0.7276],[-0.4512,1.59,0.7156],[-0.4512,1.59,-0.8156]]],interpolation:"linear",caps:true});
+// --- Electric Drive Battery Console, Articulated Stern Rudder & Pivoted Timber Tiller (-Z) ---
+let m_battery_drive_console = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.3144,0.31,-1.4008],[0.3144,0.31,-1.4008],[0.3264,0.31,-1.3888],[0.3264,0.31,-0.9712],[0.3144,0.31,-0.9592],[-0.3144,0.31,-0.9592],[-0.3264,0.31,-0.9712],[-0.3264,0.31,-1.3888]],[[-0.328,0.3355,-1.41],[0.328,0.3355,-1.41],[0.34,0.3355,-1.398],[0.34,0.3355,-0.962],[0.328,0.3355,-0.95],[-0.328,0.3355,-0.95],[-0.34,0.3355,-0.962],[-0.34,0.3355,-1.398]],[[-0.328,0.6245,-1.41],[0.328,0.6245,-1.41],[0.34,0.6245,-1.398],[0.34,0.6245,-0.962],[0.328,0.6245,-0.95],[-0.328,0.6245,-0.95],[-0.34,0.6245,-0.962],[-0.34,0.6245,-1.398]],[[-0.3144,0.65,-1.4008],[0.3144,0.65,-1.4008],[0.3264,0.65,-1.3888],[0.3264,0.65,-0.9712],[0.3144,0.65,-0.9592],[-0.3144,0.65,-0.9592],[-0.3264,0.65,-0.9712],[-0.3264,0.65,-1.3888]]],interpolation:"linear",caps:true});
+let m_stern_rudder_blade = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.0156,0.02,-2.0432],[0.0156,0.02,-2.0432],[0.024,0.02,-2.0348],[0.024,0.02,-1.7252],[0.0156,0.02,-1.7168],[-0.0156,0.02,-1.7168],[-0.024,0.02,-1.7252],[-0.024,0.02,-2.0348]],[[-0.0163,0.053,-2.05],[0.0163,0.053,-2.05],[0.025,0.053,-2.0412],[0.025,0.053,-1.7188],[0.0163,0.053,-1.71],[-0.0163,0.053,-1.71],[-0.025,0.053,-1.7188],[-0.025,0.053,-2.0412]],[[-0.0163,0.427,-2.05],[0.0163,0.427,-2.05],[0.025,0.427,-2.0412],[0.025,0.427,-1.7188],[0.0163,0.427,-1.71],[-0.0163,0.427,-1.71],[-0.025,0.427,-1.7188],[-0.025,0.427,-2.0412]],[[-0.0156,0.46,-2.0432],[0.0156,0.46,-2.0432],[0.024,0.46,-2.0348],[0.024,0.46,-1.7252],[0.0156,0.46,-1.7168],[-0.0156,0.46,-1.7168],[-0.024,0.46,-1.7252],[-0.024,0.46,-2.0348]]],interpolation:"linear",caps:true});
+let m_wooden_tiller_arm = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.0,0.5836,-1.8243],[-0.0104,0.5813,-1.8239],[-0.0188,0.5747,-1.8227],[-0.0234,0.5653,-1.821],[-0.0234,0.5547,-1.819],[-0.0188,0.5453,-1.8173],[-0.0104,0.5387,-1.8161],[0.0,0.5364,-1.8157],[0.0104,0.5387,-1.8161],[0.0188,0.5453,-1.8173],[0.0234,0.5547,-1.819],[0.0234,0.5653,-1.821],[0.0188,0.5747,-1.8227],[0.0104,0.5813,-1.8239]],[[0.0,0.6997,-1.1636],[-0.0087,0.6977,-1.1632],[-0.0156,0.6923,-1.1622],[-0.0195,0.6844,-1.1608],[-0.0195,0.6756,-1.1592],[-0.0156,0.6677,-1.1578],[-0.0087,0.6623,-1.1568],[0.0,0.6603,-1.1564],[0.0087,0.6623,-1.1568],[0.0156,0.6677,-1.1578],[0.0195,0.6756,-1.1592],[0.0195,0.6844,-1.1608],[0.0156,0.6923,-1.1622],[0.0087,0.6977,-1.1632]]],interpolation:"linear",caps:true});
+
+// --- Multi-Clip Kinetics: NLA ActionChannelbag, Keyframe Tracks, Two-Bone IK, PGA Motor FTI & XPBD ---
+
+// --- Multi-Part Assembly Profile, Surface Maps, PBR Texture Set, Holographic 10D v2 Seal, M64 & EMF ---
+
+let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {title:"Solar-Electric Catchment Canal Skiff & Water-Quality Survey Boat",parts:[{key:"boat_hull_shell",mesh:m_hull_keel,semantic_id:"made:BoatHull#boat_hull_shell",color:[0.64,0.23,0.15,1.0],roughness:0.44,metallic:0.12,shading:"smooth"},{key:"cockpit_floor_deck",parent:"boat_hull_shell",mesh:m_cockpit_floor_deck,semantic_id:"made:BoatDeck#cockpit_floor_deck",color:[0.76,0.58,0.36,1.0],roughness:0.65,metallic:0.05,shading:"smooth"},{key:"gunwale_timber_port",parent:"boat_hull_shell",mesh:m_gunwale_timber_port,semantic_id:"made:Gunwale#gunwale_timber_port",color:[0.76,0.58,0.36,1.0],roughness:0.58,metallic:0.05,shading:"smooth"},{key:"rub_strake_teal_port",parent:"boat_hull_shell",mesh:m_rub_strake_teal_port,semantic_id:"made:RubStrake#rub_strake_teal_port",color:[0.18,0.52,0.58,1.0],roughness:0.36,metallic:0.2,shading:"smooth"},{key:"gunwale_timber_starboard",parent:"boat_hull_shell",mesh:m_gunwale_timber_starboard,semantic_id:"made:Gunwale#gunwale_timber_starboard",color:[0.76,0.58,0.36,1.0],roughness:0.58,metallic:0.05,shading:"smooth"},{key:"rub_strake_teal_starboard",parent:"boat_hull_shell",mesh:m_rub_strake_teal_starboard,semantic_id:"made:RubStrake#rub_strake_teal_starboard",color:[0.18,0.52,0.58,1.0],roughness:0.36,metallic:0.2,shading:"smooth"},{key:"bow_foredeck",parent:"boat_hull_shell",mesh:m_bow_foredeck,semantic_id:"made:Foredeck#bow_foredeck",color:[0.76,0.58,0.36,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"bow_brass_mooring_post",parent:"bow_foredeck",mesh:m_bow_brass_mooring_post,semantic_id:"made:MooringBollard#bow_brass_mooring_post",color:[0.86,0.72,0.24,1.0],roughness:0.24,metallic:0.85,shading:"smooth"},{key:"stern_transom_deck",parent:"boat_hull_shell",mesh:m_stern_transom_deck,semantic_id:"made:SternDeck#stern_transom_deck",color:[0.76,0.58,0.36,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"thwart_bench_0",parent:"cockpit_floor_deck",mesh:m_thwart_bench_0,semantic_id:"made:ThwartSeat#thwart_bench_0",color:[0.54,0.34,0.18,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"thwart_bench_1",parent:"cockpit_floor_deck",mesh:m_thwart_bench_1,semantic_id:"made:ThwartSeat#thwart_bench_1",color:[0.54,0.34,0.18,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"thwart_bench_2",parent:"cockpit_floor_deck",mesh:m_thwart_bench_2,semantic_id:"made:ThwartSeat#thwart_bench_2",color:[0.54,0.34,0.18,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"canopy_stanchion_0",parent:"boat_hull_shell",mesh:m_canopy_stanchion_0,semantic_id:"made:CanopyStanchion#canopy_stanchion_0",color:[0.22,0.25,0.27,1.0],roughness:0.35,metallic:0.8,shading:"smooth"},{key:"canopy_stanchion_1",parent:"boat_hull_shell",mesh:m_canopy_stanchion_1,semantic_id:"made:CanopyStanchion#canopy_stanchion_1",color:[0.22,0.25,0.27,1.0],roughness:0.35,metallic:0.8,shading:"smooth"},{key:"canopy_stanchion_2",parent:"boat_hull_shell",mesh:m_canopy_stanchion_2,semantic_id:"made:CanopyStanchion#canopy_stanchion_2",color:[0.22,0.25,0.27,1.0],roughness:0.35,metallic:0.8,shading:"smooth"},{key:"canopy_stanchion_3",parent:"boat_hull_shell",mesh:m_canopy_stanchion_3,semantic_id:"made:CanopyStanchion#canopy_stanchion_3",color:[0.22,0.25,0.27,1.0],roughness:0.35,metallic:0.8,shading:"smooth"},{key:"sun_canopy_roof",parent:"boat_hull_shell",mesh:m_boat_canopy,semantic_id:"made:BoatCanopy#sun_canopy_roof",color:[0.84,0.74,0.5,1.0],roughness:0.64,metallic:0.08,shading:"smooth"},{key:"marine_solar_array",parent:"sun_canopy_roof",mesh:m_marine_solar_array,semantic_id:"made:SolarPanel#marine_solar_array",color:[0.1,0.25,0.48,1.0],roughness:0.16,metallic:0.35,shading:"smooth"},{key:"battery_drive_console",parent:"cockpit_floor_deck",mesh:m_battery_drive_console,semantic_id:"made:BatteryBank#battery_drive_console",color:[0.22,0.25,0.27,1.0],roughness:0.4,metallic:0.75,shading:"smooth"},{key:"stern_rudder_blade",parent:"boat_hull_shell",mesh:m_stern_rudder_blade,semantic_id:"made:Rudder#stern_rudder_blade",color:[0.64,0.23,0.15,1.0],roughness:0.46,metallic:0.2,shading:"smooth"},{key:"wooden_tiller_arm",parent:"stern_rudder_blade",mesh:m_wooden_tiller_arm,semantic_id:"made:TillerArm#wooden_tiller_arm",color:[0.76,0.58,0.36,1.0],roughness:0.52,metallic:0.05,shading:"smooth"}]});
+
+let frame_mesh = capability.invoke("hypermedia.manifold.simplify", {
+    mesh: assembly.mesh, mode: "decimate", target_triangles: 4800, max_error: 0.0130
+});
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", { mesh: frame_mesh, iterations: 6 });
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", { mesh: frame_mesh, uvs: unwrapped.uvs });
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 42108, tint: [0.6200,0.4400,0.3400], contrast: 0.24, relief: 0.005,
+    bands: [18, 4], band_strength: 0.28, roughness: 0.48, metallic: 0.16
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [0.6200,0.4400,0.3400],
+    roughness: 0.48, metallic: 0.16, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
+    colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
+    albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat", topology: true, spatial_index: true
+});
+
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        { iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_structural_datum", swing_twist_rad: [0.05, 0.05, -0.05, 0.05], solver_regime: 0, bone_length_m: 0.567, segment_mass_kg: 384.0, epistemic_tier: 1, confidence_q8: 250 },
+        { iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_primary_mechanism", parent: 0, swing_twist_rad: [0.65, 0.65, -1.57, 1.57], solver_regime: 1, bone_length_m: 0.444, segment_mass_kg: 160.0, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_service_port_or_socket", parent: 0, swing_twist_rad: [0.25, 0.25, -0.52, 0.52], solver_regime: 1, bone_length_m: 0.912, segment_mass_kg: 96.0, epistemic_tier: 1, confidence_q8: 245 }
+    ]
+});
+let rig_binds = [
+    { iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_structural_datum", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_primary_mechanism", world_position_m: [0.0, 0.891, 0.803], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_service_port_or_socket", world_position_m: [0.326, 0.486, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+];
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 4.928, actor_group_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_structural_datum", context_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat"
+});
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 4.928, actor_group_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_structural_datum", context_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat",
+    morph_targets: [
+        {
+            iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#morph_operational_deployment",
+            deltas: [{ vertex: 0, position_m: [0.0, 0.0324, 0.073] }, { vertex: 1, position_m: [0.0, 0.0243, 0.0] }]
+        },
+        {
+            iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#morph_thermal_and_service_load",
+            deltas: [{ vertex: 2, position_m: [0.0, -0.0081, 0.0] }]
+        }
+    ]
+});
+let pheno_compact = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 3, step_s: 0.015, mass_kg: 588.8, rest_height_m: 1.62,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: -0.0243, initial_spring_velocity_m_s: 0.0
+});
+let pheno_heavy = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 3, step_s: 0.015, mass_kg: 691.2, rest_height_m: 1.62,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: 0.0194, initial_spring_velocity_m_s: 0.0
+});
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat",
+    envelope: {
+        length_m: [1.825, 7.3],
+        width_m: [0.74, 2.96],
+        height_m: [0.81, 3.24],
+        mass_kg: [256.0, 1600.0]
+    },
+    frame_mass_kg: 640.0,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 640.0 },
+        { mesh: pheno_compact.mesh, mass_kg: 588.8 },
+        { mesh: pheno_heavy.mesh, mass_kg: 691.2 }
+    ],
+    mode_count: 2,
+    affordances: [
+        { action_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#act_mechanism_actuate", anchor_joint_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_primary_mechanism", capability_iri: "https://qualia.poiesis.org/ontology#MechanismActuation", topic_iri: "https://qualia.poiesis.org/topic/mechanism_actuate", category: "physical" },
+        { action_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#act_service_hatch_inspect", anchor_joint_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_structural_datum", capability_iri: "https://qualia.poiesis.org/ontology#StewardInspection", topic_iri: "https://qualia.poiesis.org/topic/service_hatch_inspect", category: "sensing" },
+        { action_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#act_couple_utility_bus", anchor_joint_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#joint_service_port_or_socket", capability_iri: "https://qualia.poiesis.org/ontology#UtilityPortCouple", topic_iri: "https://qualia.poiesis.org/topic/utility_bus_couple", category: "sensing" }
+    ],
+    developmental_keyframes: [
+        { age_days: 0.0, stage: 1, crown_scale: 1.0, trunk_scale: 1.0, lai_multiplier: 1.0 },
+        { age_days: 3650.0, stage: 2, crown_scale: 1.0, trunk_scale: 1.0, lai_multiplier: 0.98 },
+        { age_days: 10950.0, stage: 3, crown_scale: 1.0, trunk_scale: 1.0, lai_multiplier: 0.95 }
+    ]
+});
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#gtop",
+    metric_regime: "Euclidean",
+    graphs: [
+        {
+            graph_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#spatial_ports_clearances_and_sockets",
+            role: "SemanticOverlay",
+            morphology: "DirectedMultigraph",
+            anchors: [
+                { domain: "Vertex", cell_index: 0 },
+                { domain: "Vertex", cell_index: 1 },
+                { domain: "Vertex", cell_index: 2 }
+            ],
+            edges: []
+        }
+    ]
+});
+
+let xpbd_state = capability.invoke("hypermedia.kinetics.step_island_xpbd", {
+    bodies: [
+        { id: "foundation_datum", position: [0.0, 0.0, 0.0], velocity: [0.0, 0.0, 0.0], radius: 0.4, inv_mass: 0.0 },
+        { id: "primary_mechanism", position: [0.0, 0.81, 0.0], velocity: [0.01, 0.0, 0.0], radius: 0.35, inv_mass: 0.00156 }
+    ],
+    area_override: { bounds_min: [-25.0, -2.0, -25.0], bounds_max: [25.0, 25.0, 25.0], gravity: [0.0, -9.81, 0.0], linear_damping: 0.22, wind: [0.5, 0.0, 0.2] },
+    dt: 0.015625, steps: 6, substeps: 4, ground_y: 0.0
+});
+let nla_eval = capability.invoke("hypermedia.kinetics.evaluate_nla_channelbag", {
+    strips: [
+        { name: "mechanism_actuate", start_time: 0.0, end_time: 1.2, weight: 1.0, blend_mode: "replace", start_val: [0.0, 0.0, 0.0], end_val: [0.0, 0.12, 0.0], transition: "sine" },
+        { name: "service_hatch_inspect", start_time: 0.3, end_time: 1.5, weight: 0.8, blend_mode: "add", start_val: [0.0, 0.0, 0.0], end_val: [0.05, 0.0, 0.0], transition: "cubic" }
+    ],
+    eval_time: 0.6
+});
+let ik_chain = capability.invoke("hypermedia.kinetics.solve_two_bone_ik", {
+    root: [0.0, 0.1, 0.0], target: [0.25, 0.55, 0.25], pole: [0.0, 1.0, 0.0], upper_length: 0.45, lower_length: 0.42
+});
+let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
+    prev_position: [0.0, 0.0, 0.0], prev_rotation: [0.0, 0.0, 0.0, 1.0],
+    curr_position: [0.01, 0.0, 0.02], curr_rotation: [0.0, 0.0436, 0.0, 0.9990], alpha: 0.5, teleport: false
+});
+
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1800, max_error: 0.0324 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 650, max_error: 0.0778 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/electric-canal-narrowboat#lod2", topology: true, spatial_index: true });
+
+let material_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [-35.326, 148.950], base_elevation_m: 535.0, grid_side: 16, record_mode: "strata",
+    strokes: [
+        { op: "raise", x: 8.0, y: 8.0, radius: 5.5, strength: 0.18, falloff: "gaussian" },
+        { op: "smooth", x: 8.0, y: 8.0, radius: 7.0, strength: 0.32, falloff: "gaussian" }
+    ]
+});
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-2.0, -0.5, -2.0], voxel_size: 1.0, grid_dims: [4, 4, 4], epoch_s: 1732060800.0,
+    sources: [{ position: [0.0, 1.2, 0.0], e_amplitude: [8.0, 7.5, 6.0], wavelength_nm: 555.0, phase: 0.0, stokes: [0.15, 0.05, 0.0] }],
+    dipoles: [{ position: [0.0, 0.6, 0.0], dipole_moment: [0.02, 0.03, 0.01], carrier_hz: 2400000000.0, potential_v: 24.0, label: "telemetry_and_power_bus" }],
+    constitutive: { epsilon_r: 5.8, mu_r: 1.0, conductivity_s_per_m: 0.038, model: "made_world_engineered_assembly", label: "electric-canal-narrowboat EMF" }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "z", slice_index: 2, width: 256, height: 256, exposure: 1.4 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+
+let mut asset = { files: [
+    { key: "electric-canal-narrowboat.10d", resource: eont_10d.container_10d },
+    { key: "electric-canal-narrowboat-pbr.10d", resource: eont_10d.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "electric-canal-narrowboat-gtop.q42", resource: gtop_res.gtop },
+    { key: "electric-canal-narrowboat-material.m64", resource: material_m64 },
+    { key: "electric-canal-narrowboat-field.emf", resource: field_emf },
+    { key: "surface-albedo.png", resource: surface_pbr_set.colour },
+    { key: "surface-normal.png", resource: surface_pbr_set.normal },
+    { key: "surface-orm.png", resource: surface_pbr_set.orm },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg }
+] };

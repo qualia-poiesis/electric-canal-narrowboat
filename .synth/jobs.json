@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-electric-canal-narrowboat",
+      "kind": "compile",
+      "source": "source/electric-canal-narrowboat.vibe",
+      "out": "dist/electric-canal-narrowboat.hmc"
+    }
+  ]
+}
